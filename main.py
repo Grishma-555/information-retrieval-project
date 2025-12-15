@@ -67,3 +67,4 @@ for qid, qtext in queries.items():
     results = search(qtext)
     for doc_id, score in results:
         print(f"Doc {doc_id}  Score: {score:.4f}")
+
